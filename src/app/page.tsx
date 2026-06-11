@@ -319,10 +319,10 @@ export default function HomePage() {
               className="flex h-10 items-center gap-2 rounded-full border border-green-600/60 bg-green-600/10 px-4 text-sm text-green-400 transition hover:border-green-500 hover:bg-green-600/20 hover:text-green-300"
               title="Chat on WhatsApp"
             >
-              <MessageCircle className="h-4 w-4" /> WhatsApp
+              <MessageCircle className="h-4 w-4" /> Chat
             </a>
             <a href="#contact" className="btn-magnetic h-10 rounded-full border border-gold px-5 text-sm text-gold">
-              <span>Enquire Now</span>
+              <span>Enquiry</span>
             </a>
           </div>
         </nav>
