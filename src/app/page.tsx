@@ -286,7 +286,7 @@ export default function HomePage() {
           scrolled ? "border-b border-border bg-ink/70 backdrop-blur-xl" : "bg-transparent"
         }`}
       >
-        <nav className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-5 lg:px-10">
+        <nav className="mx-auto flex max-w-[1400px] items-center justify-between px-4 py-4 sm:px-6 sm:py-5 lg:px-10">
           <a href="#" className="font-display text-xl tracking-tight">
             Way<span className="text-gold">2</span>Journey
           </a>
@@ -305,23 +305,23 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-1.5 sm:gap-2 md:gap-3">
             <a
               href="tel:+918197737985"
-              className="hidden h-10 items-center gap-2 rounded-full border border-border px-4 text-sm text-muted-foreground transition hover:border-gold hover:text-foreground sm:inline-flex"
+              className="hidden h-9 items-center gap-1.5 rounded-full border border-border px-3 text-xs text-muted-foreground transition hover:border-gold hover:text-foreground sm:inline-flex sm:h-10 sm:px-4 sm:text-sm"
             >
-              <Phone className="h-4 w-4" /> +91 81977 37985
+              <Phone className="h-3.5 w-3.5 sm:h-4 sm:w-4" /> +91 81977 37985
             </a>
             <a
               href="https://wa.me/918197737985"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex h-10 items-center gap-2 rounded-full border border-green-600/60 bg-green-600/10 px-4 text-sm text-green-400 transition hover:border-green-500 hover:bg-green-600/20 hover:text-green-300"
+              className="flex h-9 items-center gap-1.5 rounded-full border border-green-600/60 bg-green-600/10 px-3 text-xs text-green-400 transition hover:border-green-500 hover:bg-green-600/20 hover:text-green-300 sm:h-10 sm:gap-2 sm:px-4 sm:text-sm"
               title="Chat on WhatsApp"
             >
-              <MessageCircle className="h-4 w-4" /> Chat
+              <MessageCircle className="h-3.5 w-3.5 sm:h-4 sm:w-4" /> Chat
             </a>
-            <a href="#contact" className="btn-magnetic h-10 rounded-full border border-gold px-5 text-sm text-gold">
+            <a href="#contact" className="btn-magnetic h-9 rounded-full border border-gold px-3.5 text-xs text-gold sm:h-10 sm:px-5 sm:text-sm">
               <span>Enquiry</span>
             </a>
           </div>
@@ -346,7 +346,7 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 gap-14 md:grid-cols-[1.4fr_1fr] md:gap-10 lg:gap-16">
-            <div className="order-2 mt-2 sm:mt-4 md:mt-0 md:order-1">
+            <div className="order-2 mt-1 sm:mt-2 md:mt-0 md:order-1">
               <h1 className="font-display text-balance text-[clamp(2.25rem,7vw,7.5rem)] font-light leading-[0.95]">
                 Visas, journeys & pilgrimages —{" "}
                 <em className="italic text-gold">handled,</em> end to end.
