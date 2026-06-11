@@ -346,7 +346,7 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 gap-14 md:grid-cols-[1.4fr_1fr] md:gap-10 lg:gap-16">
-            <div className="order-2 mt-14 sm:mt-16 md:mt-0 md:order-1">
+            <div className="order-2 mt-4 sm:mt-6 md:mt-0 md:order-1">
               <h1 className="font-display text-balance text-[clamp(2.25rem,7vw,7.5rem)] font-light leading-[0.95]">
                 Visas, journeys & pilgrimages —{" "}
                 <em className="italic text-gold">handled,</em> end to end.
